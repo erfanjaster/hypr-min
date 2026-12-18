@@ -1,5 +1,17 @@
 # hypr-min ✦
 
+> **English TL;DR** — A deliberately light Hyprland setup for CachyOS (and any
+> Arch-based distro), written for Hyprland 0.56+ with a **Lua config** (hyprlang
+> is deprecated; Lua keeps it alive across rolling updates).
+> Theme: **Graphite & Gold** — dark graphite background, warm gold accents.
+> Every part is chosen for the smallest footprint and the fewest moving parts:
+> waybar, fuzzel, mako, hyprpaper, hyprlock + hypridle, hyprpolkitagent,
+> hyprshutdown, kitty, cliphist + wl-clipboard, grim + slurp, nmcli.
+> Configs live in `dotfiles/`, docs in `docs/`, checks in `tests/`.
+> The full guide below is in Persian.
+
+---
+
 یک ستاپ هایپرلند **خیلی سبک، زیبا و بی‌دردسر** برای CachyOS (و هر توزیع Arch-محور).
 طراحی‌شده بر پایهٔ هایپرلند **0.56+ با کانفیگ Lua** (فرمت قدیمی hyprlang منسوخ شده؛
 این ستاپ روی سینتکس آینده‌نگر نوشته شده تا آپدیت‌های rolling توزیع خرابش نکنند).
